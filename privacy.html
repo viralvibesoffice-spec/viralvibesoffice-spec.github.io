@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Viral Vibes</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #d97706;
+        --border: #e2e8f0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    h2 { margin: 24px 0 8px; font-size: 18px; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+    nav {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 31, 2026 &middot; Application: <strong>Viral Vibes</strong></p>
+
+      <p>
+        This Privacy Policy explains how <strong>Viral Vibes</strong> accesses, uses, stores, and protects data when connecting to Google APIs (including the YouTube Data API v3) and Meta APIs (Facebook Pages and Instagram Graph API).
+      </p>
+
+      <h2>1. Who Uses This Application</h2>
+      <p>
+        Viral Vibes is a private, single-owner publishing automation tool operated solely by the owner of the Viral Vibes YouTube channel, Facebook Page, and Instagram account. It is not offered to the general public and does not accept third-party user registrations.
+      </p>
+
+      <h2>2. Data Accessed</h2>
+      <ul>
+        <li>OAuth authorization tokens required to upload videos, set custom thumbnails, and publish video metadata (title, description, tags, privacy status) to the owner's own YouTube channel, Facebook Page, and Instagram account.</li>
+        <li>The application does <strong>not</strong> collect, read, or process personal data belonging to viewers or other third-party users.</li>
+      </ul>
+
+      <h2>3. How Data Is Used</h2>
+      <p>
+        Google user data and API permissions are used strictly to upload and manage the owner's own video content on YouTube. Viral Vibes complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.
+      </p>
+
+      <h2>4. Data Storage &amp; Security</h2>
+      <ul>
+        <li>OAuth credentials and API tokens are stored exclusively as encrypted environment secrets inside the owner's private GitHub repository for automated execution.</li>
+        <li>No data or tokens are sold, rented, or shared with third parties, advertisers, or data brokers.</li>
+      </ul>
+
+      <h2>5. Revoking Access &amp; Data Deletion</h2>
+      <p>
+        The account owner can revoke Google API access at any time via <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account Security Permissions</a>, and delete stored tokens from GitHub Secrets immediately.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For questions about this Privacy Policy, contact: <a href="mailto:viral.vibes.office@gmail.com">viral.vibes.office@gmail.com</a>
+      </p>
+
+      <nav>
+        <a href="./index.html">&larr; Back to Home</a> &nbsp;&middot;&nbsp; <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>

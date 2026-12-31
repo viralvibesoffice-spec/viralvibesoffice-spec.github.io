@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viral Vibes — Content Studio & Publishing Tool</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #d97706;
+        --border: #e2e8f0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    p { margin: 0 0 16px; color: var(--muted); }
+    ul { margin: 0 0 20px; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <span class="badge">Viral Vibes Studio</span>
+      <h1>Viral Vibes</h1>
+      <p>
+        <strong>Viral Vibes</strong> is a personal media publishing application built and operated solely by the channel owner to publish original Hindi and Bhojpuri storytelling episodes, news explainers, personal finance awareness clips, tech tips, and mystery shorts.
+      </p>
+      <h2>What this app does</h2>
+      <ul>
+        <li>Uploads owner-created video files, titles, descriptions, tags, and custom thumbnails to the owner's YouTube channel via the YouTube Data API v3.</li>
+        <li>Cross-posts the same videos and cover images to the owner's linked Facebook Page and Instagram professional account.</li>
+        <li>Used strictly by the account owner for private automation—there are no public sign-ups, subscriptions, or third-party user accounts.</li>
+      </ul>
+      <h2>Channels</h2>
+      <ul>
+        <li>YouTube: <a href="https://www.youtube.com/channel/UClzNXyxjdD_AqWEqys6UfwQ" rel="noopener">Viral Vibes</a></li>
+        <li>Instagram: <a href="https://www.instagram.com/viralvibesoffice/" rel="noopener">@viralvibesoffice</a></li>
+        <li>Contact: <a href="mailto:viral.vibes.office@gmail.com">viral.vibes.office@gmail.com</a></li>
+      </ul>
+      <nav>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+    <footer>&copy; 2026 Viral Vibes. All rights reserved.</footer>
+  </main>
+</body>
+</html>
